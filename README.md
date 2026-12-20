@@ -1,46 +1,33 @@
-<div align="center">
+<p>
+  <a href="https://github.com/aimjay31">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=aimjay31&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131931548%3Fu%3D39620d6c19e66f64b104a9efbe4d71a7a1e19348%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=aimjay31&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F131931548%3Fu%3D39620d6c19e66f64b104a9efbe4d71a7a1e19348%26v%3D4&amp;mode=light" alt="aimjay31 — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-# Maikent Jeorge C. Lopez
+<p>
+  <a href="https://github.com/aimjay31"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=aimjay31&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=aimjay31&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@aimjay31" height="32"></picture></a>
+  <a href="https://github.com/MartialbutDev/AIMS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=aimjay31&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=AIMS&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=aimjay31&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=AIMS&amp;mode=light" alt="AIMS" height="32"></picture></a>
+  <a href="https://github.com/aimjay31?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=aimjay31&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=aimjay31&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-**Student • Aspiring Software Developer**
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=aimjay31&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=aimjay31&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-I enjoy learning new technologies and building practical projects. I’m currently working on **[AIMS](https://github.com/MartialbutDev/AIMS)** and learning **React**.
+<p>
+  <a href="https://github.com/MartialbutDev/AIMS"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=aimjay31&amp;skin=blueprint-cad&amp;i=0&amp;r=AIMS&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=aimjay31&amp;skin=blueprint-cad&amp;i=0&amp;r=AIMS&amp;mode=light" alt="AIMS" width="49%"></picture></a>&nbsp;<a href="https://github.com/aimjay31/skills-introduction-to-git"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=aimjay31&amp;skin=blueprint-cad&amp;i=1&amp;r=skills-introduction-to-git&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=aimjay31&amp;skin=blueprint-cad&amp;i=1&amp;r=skills-introduction-to-git&amp;mode=light" alt="skills-introduction-to-git" width="49%"></picture></a>
+</p>
 
-[GitHub Profile](https://github.com/aimjay31) · [Email](mailto:lopez.maikent.jeorge0531@gmail.com) 
+<p>
+  <a href="https://github.com/aimjay31/text-emotion-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=aimjay31&amp;skin=blueprint-cad&amp;i=2&amp;r=text-emotion-detection&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=aimjay31&amp;skin=blueprint-cad&amp;i=2&amp;r=text-emotion-detection&amp;mode=light" alt="text-emotion-detection" width="49%"></picture></a>&nbsp;<a href="https://github.com/aimjay31/Surround-Sound"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=aimjay31&amp;skin=blueprint-cad&amp;i=3&amp;r=Surround-Sound&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=aimjay31&amp;skin=blueprint-cad&amp;i=3&amp;r=Surround-Sound&amp;mode=light" alt="Surround-Sound" width="49%"></picture></a>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=aimjay31&label=Profile%20views&color=2563EB&style=flat" alt="Profile views" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=aimjay31&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=aimjay31&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-</div>
+<p>
+  <a href="https://github.com/aimjay31"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=aimjay31&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=aimjay31&amp;skin=blueprint-cad&amp;mode=light" alt="aimjay31's contribution space shooter" width="100%"></picture></a>
+</p>
 
----
-
-## About
-
-- 🎓 Student exploring software and web development.
-- 🔭 Building **[AIMS](https://github.com/MartialbutDev/AIMS)**.
-- 🌱 Currently learning **React**.
-- 📂 Browse [my repositories](https://github.com/aimjay31?tab=repositories).
-- ✉️ Contact: [lopez.maikent.jeorge0531@gmail.com](mailto:lopez.maikent.jeorge0531@gmail.com)
-
-## Technologies
-
-**Languages & web**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=222) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
-**Frameworks & libraries**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB) ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-222?style=flat&logo=flask&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-
-**Tools & platforms**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
-
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=aimjay31&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=aimjay31&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=aimjay31">GitSkins</a></sub>
